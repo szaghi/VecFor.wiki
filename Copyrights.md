@@ -1,0 +1,20 @@
+[![License](https://img.shields.io/badge/license-GNU%20GeneraL%20Public%20License%20v3,%20GPLv3-blue.svg)]()
+[![License](https://img.shields.io/badge/license-BSD2-red.svg)]()
+[![License](https://img.shields.io/badge/license-BSD3-red.svg)]()
+[![License](https://img.shields.io/badge/license-MIT-red.svg)]()
+
+VecFor is an open source project, it is distributed under a multi-licensing system:
+
++ for FOSS projects:
+  - [GPL v3](http://www.gnu.org/licenses/gpl-3.0.html), read [[VecFor-GPLv3|LICENSE.gpl3]];
++ for closed source/commercial projects:
+  - [BSD 2-Clause](http://opensource.org/licenses/BSD-2-Clause), read [[VecFor-BSD-2-Clause|LICENSE.bsd-2]];
+  - [BSD 3-Clause](http://opensource.org/licenses/BSD-3-Clause), read [[VecFor-BSD-3-Clause|LICENSE.bsd-3]];
+  - [MIT](http://opensource.org/licenses/MIT), read [[VecFor-MIT|LICENSE.mit]].
+
+Anyone is interest to use, to develop or to contribute to VecFor is welcome, feel free to select the license that best matches your soul!
+
+The authors know that the above licensing system could be redundant. However, it has been chosen to allow the most permissive library's usage possible, we just want to say
+
+##### Do whatever you want to
+with this code, we do not mind about that!
