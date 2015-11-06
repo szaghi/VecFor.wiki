@@ -2,7 +2,14 @@
 
 ## [Unreleased](https://github.com/szaghi/VecFor/tree/HEAD)
 
-[Full Changelog](https://github.com/szaghi/VecFor/compare/v1.0.1...HEAD)
+[Full Changelog](https://github.com/szaghi/VecFor/compare/v1.0.2...HEAD)
+
+**Implemented enhancements:**
+
+- Complete regression tests suite [\#4](https://github.com/szaghi/VecFor/issues/4)
+
+## [v1.0.2](https://github.com/szaghi/VecFor/tree/v1.0.2) (2015-11-06)
+[Full Changelog](https://github.com/szaghi/VecFor/compare/v1.0.1...v1.0.2)
 
 **Implemented enhancements:**
 
